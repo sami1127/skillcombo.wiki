@@ -119,3 +119,5 @@ $ php artisan migrate
 ## 動作確認
 以下にアクセスしてLaravelのindex.phpが出れば成功  
 [http://localhost/](http://localhost/)
+PHPMyAdminは以下  
+[http://localhost:8080/](http://localhost:8080/)
